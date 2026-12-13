@@ -1,0 +1,11 @@
+Priya Verma
+priya.verma@example.com | +91 9822233445
+
+Skills
+Java, MySQL, Spring Boot, Docker, Git, Agile
+
+Experience
+Backend Developer, WebWorks Solutions    Jun 2024 - Present
+
+Education
+BCA, Delhi University, 2021 - 2024

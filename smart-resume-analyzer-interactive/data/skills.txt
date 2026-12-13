@@ -1,0 +1,31 @@
+# Canonical Skill | Category | aliases (comma-separated)
+Java | Backend | core java, jdk, j2ee
+Spring Boot | Backend | spring-boot, springboot
+Spring | Backend | spring framework
+Hibernate | Backend | orm, jpa
+REST API | Backend | rest, restful, rest apis, api development
+Microservices | Architecture | microservice, service-oriented
+Kafka | Messaging | apache kafka, event streaming
+MySQL | Database | mysql db
+PostgreSQL | Database | postgres, psql
+Oracle | Database | oracle db, pl/sql
+SQL | Database | structured query language, t-sql
+Docker | DevOps | containerization, dockerfile
+Kubernetes | DevOps | k8s
+AWS | Cloud | amazon web services, ec2, s3, lambda
+Git | Tools | github, gitlab, version control
+Maven | Build Tools | apache maven, pom.xml
+JUnit | Testing | junit5, junit 5, unit testing
+Agile | Methodology | scrum, kanban, agile methodology
+JavaScript | Frontend | js, es6, ecmascript
+TypeScript | Frontend | ts
+React | Frontend | react.js, reactjs
+Angular | Frontend | angular.js, angularjs
+Node.js | Backend | nodejs, node js
+HTML | Frontend | html5
+CSS | Frontend | css3, tailwind, tailwindcss
+Python | Programming | py
+Pandas | Data Science | dataframe
+Machine Learning | AI/ML | ml, scikit-learn
+Linux | Systems | ubuntu, bash, shell scripting, unix
+Communication | Soft Skills | stakeholder management, presentation, teamwork

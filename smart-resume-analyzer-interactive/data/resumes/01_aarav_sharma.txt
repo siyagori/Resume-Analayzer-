@@ -1,0 +1,15 @@
+Aarav Sharma
+aarav.sharma@example.com | +91 9811122334
+
+Summary
+Backend Engineer with 4 years of experience designing REST APIs and microservices.
+
+Skills
+Java, Spring Boot, REST API, PostgreSQL, Docker, AWS, Git, JUnit, Microservices, Linux
+
+Experience
+Senior Backend Engineer, FinTech Labs    Jan 2023 - Present
+Software Engineer, CloudScale Systems   Jan 2022 - Dec 2022
+
+Education
+B.Tech in Computer Science, Chitkara University, 2018 - 2022
